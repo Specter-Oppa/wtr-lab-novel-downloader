@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "WTR LAB Downloader V7",
+  "description": "WTR LAB chapter downloader, EPUB export, glossary-aware replacements, and watermark controls.",
+  "version": "7.9.1",
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://wtr-lab.com/en/*",
+        "https://beta.wtr-lab.com/*"
+      ],
+      "js": [
+        "vendor/jszip.min.js",
+        "content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "host_permissions": [
+    "https://wtr-lab.com/*",
+    "https://beta.wtr-lab.com/*",
+    "https://img.wtr-lab.com/*",
+    "https://graphql.anilist.co/*",
+    "https://kitsu.io/*",
+    "https://api.waifu.im/*",
+    "https://safebooru.org/*"
+  ]
+}
