@@ -1,6 +1,6 @@
 # WTR-LAB Novel Downloader
 
-A Chrome extension built from the WTR LAB userscript. It adds chapter downloading and EPUB export, text replacements, and related reading tools on supported WTR LAB pages.
+A Chrome extension built from WTR LAB userscript version 7.9.3. It adds chapter downloading and EPUB export, text replacements, and related reading tools on supported WTR LAB pages.
 
 ## Install in Chrome
 

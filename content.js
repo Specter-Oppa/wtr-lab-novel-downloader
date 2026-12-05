@@ -1,7 +1,8 @@
 // ==UserScript==
 // @name         WTR LAB Mobile and PC Updated V7 Chapter Download + Word Replace
 // @namespace    Violentmonkey Scripts
-// @version      7.9.1
+// @version      7.9.3
+// @icon         data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAKuElEQVR42u2aeXRU1R3H3733LfNmyWSZCVlkC1v2BIOQEAMJQRDQgFAVoXiQHKDi0p6eU4+2bpRjT61VW7Rqq21VkCpqBQHZAhhCICEkRAiSlZCQhCST2fPmzZt33739Y8QDtHrIJCD25P75trmfd7+/3/3+fm/A2AlJzI95QOZHPoYBhgGGAYYB/q8AIAQAgMuPAAAghFcdvBkBKGUQgqqKNU27fLqEEFVVCaHXiWHIADiOtdudOdnZSUmJXq8XQgghxKpqtVoK8meMGhUvyzKEQ69YFBFlHYKnICRJvvS0lA3rnzMZjVXVNYQQjuPcHk9udvaG55+NjIisrjmJsTrk6zAErwQAQAiJioxYtXJlRnoahJDnOUopwzCUUkEniKK4aFHRgvl3ulxujmODp24WAEopx3Eej/fee5fMnJGLMcZYI4R+exoh1NHRKfX3L1+2NHf6dIfDxXHcTQTA87zD4Zg5M2918cqq6ppTp88YTUZKyeXrAyBobWu3Rkc/tHJFfHxcQB1KIcHBJU0o+/0JCWMfW7dWVdQT1TUa0eCVk9M0LcwUVlv71f59B4ruWrB40cJAQGFZ9qYAQAghhNYUr5o8OfPTbdvb2ttNRqNGyJUiYyCEARUfKi2tb2hcvnxpTna2w+EYKiHBkKUvCEJPT2/hrPyFRXcfLis/UV2DIPqfFxNC9Dqhp7f385279DpxTfFDY8eMGaqsGuIjWJb1eryTMzPWrV3T2dlVUnIQY8xdSj7fBXz6dN2Onbtysqc+uGIZyyKE0A8DEMyb5gjzL3/xWFxMzPadO3t6ewVBIFeJ5wodMcGtreJ4Vd2Zs/f9ZEn2tGk2Wx8/aCHB0KQv+/33LVkydeqUnbt3f/31WY7jKKUAgO9KL4BhKCGCIEiS74vde32yvLq4eMKEcb5BC2nANyMIfT7f1Kxbly+7v7GxufL4iSASAAxWMcaYaNqlpaAMwxBKMMbBFSCE8Dzf1NKybduOjPSUtauLyfdiDz0AAICBgBCyZPEiUS8e+rLU6/XyPE8pxZjEx8fFxIxwud0+n4wQopQilnW7PSrGoigqihKcKoKw+uTJqurq3Nyc1JRkRfHfUACs4lGjR2ZlZdXVnW093waDE0XI4/UkjBkDAWhoaFQUBUJICMNz3MWL3U6Hc9KkCRaLBWMc3PtkWa6pqTXojTnTpnk8/YOJ5gED+P1KRlq6Xi+erquTJInnOACAoiixsTFTsrKamlrO1jfwPM8wDKVEFMXmlpbDR8rGjU3ISE+TZTk4Vwih0+XWNJyRkc4LfDB+bhCApuGYmBEAAI/HE9R6UNyzCwri4mI+3bat9XybyWQihBBCEEIAgC9Lyzo6OgpnFURbrbLsZwDD85ytz9bU1BwdbQ03mzVNu3FBDCGU+iVR1JmMxmD8SZI0evTovLzc8orK3Xv29fT0eDyeoMnz+/0BVa2tPbX103/HxcXm588AEEAGEkJFnS4qKopoWJIkCGHIFnVgAIQQQRDOnPlakQMTJ4w3GAyapukN+tmFBZIkvfP3d2022yPr1t455w4AgNPpihkx4qcPLE0Yl7D5gw+rqk7MKSwcM3qUJEkY4/j4+NGjRlbX1A4ykw6soAm+147OruTkxLS01KbmlvPn27KnTr13yeKXX/nT4bIjL2x4PnHSxMmZGaqKz7W2rlldvGD+vJSkJEnq/2LPvtTk5OSkxJO1XyEICwpmhpnNb/717T5bH8uGXiQMuCKDEPr9iuyX582dCyFwuVyLFxaZzeajFZUL5s9LSkz6/UsvcyxbWJA/f95cnSi+9bd3BEFY/sD9qSkper04duwYt8erado9i4oOlR7+10dbRZ34PVv4dSkpRVHX2taWlpp6W1ZWekaaTuD/8MdXY2NjBF548aWX6xsa6+sbRo68JSMt7d33Nn32+Y6W5nMsy06enFly8KDL5cqdnm0yhVktlmfWb7D32XmeHwwACKG9DiHEGBuNptc3vpI/I++Z53772htvpqWmOuz2iz090Var0+UaeUt8WFjYhQsdDMMoikIpNZvN3T09OdlTX1i/XhR1b//jn+9u+iDCbFZV9QdwoxBCTVONBsOXpWU7du4yGgxtbW0+WbZaLIqihJlMvb22+voGrGmapvE8LwiCJElhJlNt7aktH36oE0WsYg1jwAy2NAsFgGVZWZaf/vVTo0aOeu/9zQ6HQy+KOp0u2AJiWRZjzPOcwaAHl5ycqqoAAJ0gaJq2a/eeujNnfv74o5npaW63e5DV2YABOJa12WyFswryZ+Rt/fiTI+XlAELZ7/d4PBZLFKXU6/WyLCKEahoJGm+312s2h/E819nVZTKZ7HbH+5u2IAgfXruGF/hBLsLAghgAQCgNM5nWP/c01rRXN27s7unlOG5EdHTR3XctW3p/wtgx7e0XXC73JTdBWZadmXd78UMrp+dk+/3+Cx2dHMd1dHXxLHf3gvkdF7uOVVSGh4djTQM3AIDjOJfb/ei6n80qyH/9jbcqKo6LouhwOFasWPbkE79KmjTp9tund3Z2VdfU8DwPIfT55KSkxN88+cQdhYWZmenxcXGlh8sCgYBPli9e7M7NzU1LST5w8FBAURCE9HpLCCEkSVLipIn3LCw6eqxif8mBQEBFCGGMo6KiKKVd3d0IoYjIiODGBACDMQ43m3mB77XZXC43YlFMtDUY5d09Pe9v/mDi+PGPP/JwQFVDNqRwQPphEXp47RqE2C0fbfV4vXq9DmNsMBiOHas8dfp0VGRk+4WOmpqTsuwPOjxR1LWcO1d1olovigyllcerms+1CoJAKdE07cDBQ3v3l9y1YH5mRrrL7WZZdB0lhBDyer1z5sxetfLBTZu3fLFnD6U0OEuO43p7befb2vrs9s+2bz9WUYkQBABQ+s2idXR2OZzOsvKjH3/ymdPl4jlO0wjPc/39/Xanc0ZeXnxsbOmRstCi+VoBgpvXU08+4fV6//zaXxwOp06n+9bAaJp2rrV1776SpubmoIW+/MbeXlvJwUPHq05QSgRB+Lb/jhDq6+vjeW7+vLmtbW319Q2CIAzUFMFrnL2iKLdNyUpJTt72+c4+u10UrzAwAACDwRAbGxMeHn5VaRJsqMSMGBFttSKECCHBC4J1nCRJe/eXtLW3z8zLUwKhtBzhNapfCQQy0tMIIafr6vol6aqYo5RqmqaqKsb4v19hcINTVfWqU5RSnSBIkq+7u+fWzEyjwRBCacZeewQrisIiZA4L41j2mwJ/sN+jIGUYnyR5vV6/309IKHXZNQFQSgWOq29sEgRhzpzZVSeqHQ6HKIqD/KxANM2vKClJSZmZmc0tLU6n02gwDLS8vFYAxLKdnZ1l5eWLFxY1NjQerajEGGtYC80HAAYQSiEEE8ePX128yhIV8erGXREREdrAffW12mkIYSAQiIqMfP7Zp6dk3dp5scveZyeEhqojoGmaThTGJ4xzuly/e/GlkgMHo63WYN/letUDCCElELBaLWkpqdNzpiVOmshzIdYilFKO5+x2R9mRo0eOlJ9tqLdYLH5/KB2ugRU0wZ1LURSfLAcCAUppyF6SMhRBpNeLol7kOV4N9bPNwLx4MIvr9XqjwQAgYAbnhCmllFJCCMY45JzGhvCr2mAaUUM9hv8rMQwwDDAMMAwwDDAMMAwwDPAjHv8BPiVmk628N1QAAAAASUVORK5CYII=
 // @description  Advanced text replacer that preserves the site glossary, PC and mobile friendly and full JSON import/export compatibility. Works for beta site, but does not download from beta site. Can blacklist terms and remove watermarks. Comment feedback if not good. 
 // @author       lieflatandsleep (saltedfish)
 // @match        https://wtr-lab.com/en/*
@@ -342,37 +343,54 @@ function findCoverImageUrl() {
     return null;
   }
 
+const EPUB_CSS = `
+body { margin: 0; padding: 0 4%; font-family: Georgia, "Times New Roman", serif; line-height: 1.65; text-align: left; }
+h1 { font-size: 1.45em; font-weight: bold; text-align: center; line-height: 1.3; margin: 1.6em 0 1.5em; }
+p { margin: 0 0 0.95em; padding: 0; orphans: 2; widows: 2; }
+p.scene { text-align: center; margin: 1.4em 0; }
+.titlepage { text-align: center; margin-top: 30%; }
+.titlepage h1 { font-size: 1.8em; margin-bottom: 0.6em; }
+.titlepage p { font-style: italic; opacity: 0.8; }
+.cover { text-align: center; }
+.cover img { max-width: 100%; max-height: 95vh; height: auto; }
+`;
+
+function xhtmlDoc(title, bodyInner, bodyClass = "") {
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" xml:lang="en" lang="en">
+<head><meta charset="utf-8"/><title>${escapeXml(title)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head>
+<body${bodyClass ? ` class="${bodyClass}"` : ""}>
+${bodyInner}
+</body>
+</html>`;
+}
+
 async function downloadAsEPUB(novelTitle, allContent, chapterOrders) {
     await ensureJSZip();
     const zip = new JSZip();
     zip.file("mimetype", "application/epub+zip", { compression: "STORE" });
     const metaInf = zip.folder("META-INF");
     const oebps = zip.folder("OEBPS");
-    const imagesFolder = oebps.folder("images");
+    const bookUuid = `urn:uuid:${crypto.randomUUID()}`;
+    const bookTitle = novelTitle || "Untitled";
 
     metaInf.file("container.xml", `<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`);
+    oebps.file("style.css", EPUB_CSS);
 
-    let coverHref = null, coverId = "cover-image", coverMime = "image/jpeg";
-
+    // ---- Cover (optional) ----
+    let coverHref = null, coverMime = "image/jpeg";
     try {
-      const coverUrl = findCoverImageUrl(); // Calls your working Regex function
+      const coverUrl = findCoverImageUrl();
       if (coverUrl) {
-        const absolute = new URL(coverUrl, location.href).href;
-
-        // FIX 1: Removed { credentials: "include" } so the CDN allows the download
-        const resp = await fetch(absolute);
-
+        const resp = await fetch(new URL(coverUrl, location.href).href);
         if (resp.ok) {
           const buf = await resp.arrayBuffer();
           const ct = resp.headers.get("content-type") || "";
-
-          let ext = ct.includes("png") ? "png" : (ct.includes("webp") ? "webp" : "jpg");
-
-          // FIX 2: Force standard image/jpeg format for E-readers
+          const ext = ct.includes("png") ? "png" : (ct.includes("webp") ? "webp" : "jpg");
           coverMime = ext === "png" ? "image/png" : (ext === "webp" ? "image/webp" : "image/jpeg");
-
           coverHref = `images/cover.${ext}`;
-          imagesFolder.file(`cover.${ext}`, new Uint8Array(buf));
+          oebps.folder("images").file(`cover.${ext}`, new Uint8Array(buf));
         } else {
           console.error("[EPUB] Cover image download failed. HTTP Status:", resp.status);
         }
@@ -382,42 +400,102 @@ async function downloadAsEPUB(novelTitle, allContent, chapterOrders) {
       coverHref = null;
     }
 
+    // ---- Chapter titles (decode entities; they get re-escaped where used) ----
     const chapterTitles = chapterOrders.map((num, i) => {
       const html = allContent[i] || "";
       const m = html.match(/<h[1-3][^>]*>([^<]+)<\/h[1-3]>/i);
-      if (m && m[1]) return m[1].trim();
+      if (m && m[1]) return unescapeXml(m[1]).trim();
       const found = chapters.find(c => String(c.order) === String(num));
       return found ? found.title : `Chapter ${num}`;
     });
 
+    // ---- Navigation (EPUB3 nav + EPUB2 NCX for older readers) ----
     const tocEntries = chapterOrders.map((num, i) => `<li><a href="ch${num}.xhtml">${escapeXml(chapterTitles[i])}</a></li>`).join("\n");
-    oebps.file("nav.xhtml", `<?xml version="1.0" encoding="UTF-8"?><html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops"><head><title>Table of Contents</title></head><body><nav epub:type="toc" id="toc"><h1>Contents</h1><ol>${tocEntries}</ol></nav></body></html>`);
+    oebps.file("nav.xhtml", xhtmlDoc("Table of Contents", `<nav epub:type="toc" id="toc"><h1>Contents</h1><ol>\n${tocEntries}\n</ol></nav>`));
 
-    const manifestItems = [`<item id="nav" href="nav.xhtml" properties="nav" media-type="application/xhtml+xml"/>`, ...chapterOrders.map(num => `<item id="ch${num}" href="ch${num}.xhtml" media-type="application/xhtml+xml"/>`)];
+    const navPoints = chapterOrders.map((num, i) =>
+      `<navPoint id="np${num}" playOrder="${i + 1}"><navLabel><text>${escapeXml(chapterTitles[i])}</text></navLabel><content src="ch${num}.xhtml"/></navPoint>`
+    ).join("\n");
+    oebps.file("toc.ncx", `<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1"><head><meta name="dtb:uid" content="${bookUuid}"/><meta name="dtb:depth" content="1"/><meta name="dtb:totalPageCount" content="0"/><meta name="dtb:maxPageNumber" content="0"/></head><docTitle><text>${escapeXml(bookTitle)}</text></docTitle><navMap>
+${navPoints}
+</navMap></ncx>`);
 
-    // FIX 3: Inject the safe coverMime type we defined earlier
-    if (coverHref) manifestItems.splice(1, 0, `<item id="${coverId}" href="${coverHref}" media-type="${coverMime}"/>`);
+    // ---- Front matter ----
+    if (coverHref) {
+      oebps.file("cover.xhtml", xhtmlDoc("Cover", `<div class="cover"><img src="${coverHref}" alt="Cover"/></div>`));
+    }
+    oebps.file("titlepage.xhtml", xhtmlDoc(bookTitle, `<div class="titlepage"><h1>${escapeXml(bookTitle)}</h1><p>${chapterOrders.length} chapters</p></div>`));
 
-    const metaCoverTag = coverHref ? `<meta name="cover" content="${coverId}"/>` : "";
-
-    oebps.file("content.opf", `<?xml version="1.0" encoding="utf-8"?><package version="3.0" xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>${escapeXml(novelTitle || "Untitled")}</dc:title><dc:language>en</dc:language><dc:identifier id="BookId">urn:uuid:${crypto.randomUUID()}</dc:identifier>${metaCoverTag}</metadata><manifest>${manifestItems.join("\n")}</manifest><spine>${chapterOrders.map(num => `<itemref idref="ch${num}"/>`).join("\n")}</spine></package>`);
-
+    // ---- Chapters ----
     allContent.forEach((html, idx) => {
-      const order = chapterOrders[idx];
-      oebps.file(`ch${order}.xhtml`, `<?xml version="1.0" encoding="UTF-8"?><html xmlns="http://www.w3.org/1999/xhtml"><head><title>${escapeXml(chapterTitles[idx])}</title></head><body>${html}</body></html>`);
+      oebps.file(`ch${chapterOrders[idx]}.xhtml`, xhtmlDoc(chapterTitles[idx], html));
     });
 
-    if (coverHref) oebps.file("cover.xhtml", `<?xml version="1.0" encoding="UTF-8"?><html xmlns="http://www.w3.org/1999/xhtml"><head><title>Cover</title></head><body><div style="text-align:center;"><img src="${coverHref}" alt="Cover" style="max-width:100%;height:auto;"/></div></body></html>`);
+    // ---- Package ----
+    const manifestItems = [
+      `<item id="nav" href="nav.xhtml" properties="nav" media-type="application/xhtml+xml"/>`,
+      `<item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>`,
+      `<item id="css" href="style.css" media-type="text/css"/>`,
+      ...(coverHref ? [
+        `<item id="cover-image" href="${coverHref}" media-type="${coverMime}" properties="cover-image"/>`,
+        `<item id="cover" href="cover.xhtml" media-type="application/xhtml+xml"/>`
+      ] : []),
+      `<item id="titlepage" href="titlepage.xhtml" media-type="application/xhtml+xml"/>`,
+      ...chapterOrders.map(num => `<item id="ch${num}" href="ch${num}.xhtml" media-type="application/xhtml+xml"/>`)
+    ];
+    const spineItems = [
+      ...(coverHref ? [`<itemref idref="cover"/>`] : []),
+      `<itemref idref="titlepage"/>`,
+      ...chapterOrders.map(num => `<itemref idref="ch${num}"/>`)
+    ];
+    const modified = new Date().toISOString().replace(/\.\d+Z$/, "Z");
+    const metaCoverTag = coverHref ? `<meta name="cover" content="cover-image"/>` : "";
 
-    const blob = await zip.generateAsync({ type: "blob" });
+    oebps.file("content.opf", `<?xml version="1.0" encoding="utf-8"?>
+<package version="3.0" xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId" xml:lang="en"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>${escapeXml(bookTitle)}</dc:title><dc:language>en</dc:language><dc:identifier id="BookId">${bookUuid}</dc:identifier><meta property="dcterms:modified">${modified}</meta>${metaCoverTag}</metadata>
+<manifest>
+${manifestItems.join("\n")}
+</manifest>
+<spine toc="ncx">
+${spineItems.join("\n")}
+</spine></package>`);
+
+    const blob = await zip.generateAsync({ type: "blob", mimeType: "application/epub+zip" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = `${sanitizeFilename(novelTitle || "book")}.epub`;
+    a.download = `${sanitizeFilename(bookTitle)}.epub`;
     document.body.appendChild(a); a.click(); document.body.removeChild(a);
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   }
 
   // --- 7. FETCH ENGINE ---
+// --- Chapter HTML helpers ---
+function escapeText(str) { return (str + "").replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]); }
+function unescapeXml(str) { return (str + "").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&'); }
+
+function formatChapterTitle(order, title) {
+  const t = String(title || "").replace(/\s+/g, " ").trim();
+  if (!t) return `Chapter ${order}`;
+  // Title already starts with "Chapter 12", "Ch. 12", "12:" etc. -> don't prefix again
+  if (/^(chapter|ch\.?|episode|vol(ume)?)\s*\d+/i.test(t) || /^\d+\s*[:.\-–—]/.test(t)) return t;
+  return `Chapter ${order}: ${t}`;
+}
+
+function buildChapterHtml(order, title, text) {
+  const isBlocked = (typeof window.wtrIsBlockedLine === "function") ? window.wtrIsBlockedLine : () => false;
+  const lines = String(text || "")
+    .split(/\r?\n/)
+    .map(l => l.replace(/\s+/g, " ").trim())
+    .filter(l => l && !isBlocked(l));
+  const body = lines.map(l =>
+    /^[\*\-–—=~#•·_\s]{3,}$/.test(l)
+      ? `<p class="scene">* * *</p>`
+      : `<p>${escapeText(l)}</p>`
+  ).join("\n");
+  return `<h1>${escapeText(formatChapterTitle(order, title))}</h1>\n${body}`;
+}
+
 // --- 7. FETCH ENGINE ---
 async function fetchChapterContent(order) {
   // 1. Get metadata and content_url from main API
@@ -490,7 +568,7 @@ async function fetchChapterContent(order) {
   if (!bodyArray.length && typeof contentData === "string") {
     const processedText = applyReplacementsVToText(contentData, id);
     // Use self-closing <br/> for XHTML compliance
-    return `<h1>${order}: ${escapeXml(processedTitle)}</h1><p>${processedText.replace(/\n/g, "<br/>")}</p>`;
+    return buildChapterHtml(order, processedTitle, processedText);
   }
 
   if (!bodyArray.length) {
@@ -542,7 +620,7 @@ bodyArray.forEach((el) => {
   const processedText = applyReplacementsVToText(rawText, id);
 
   // FIX 3: Use self-closing <br/> and escape the title for valid XHTML parsing
-  return `<h1>${order}: ${escapeXml(processedTitle)}</h1><p>${processedText.replace(/\n/g, "<br/>")}</p>`;
+  return buildChapterHtml(order, processedTitle, processedText);
 }
   async function executeDownloadLoop(novelId, title, coverUrl, selectedArr, isContinue = false, storedTargetOrders = null) {
     stopDownloadFlag = false;
@@ -638,7 +716,7 @@ bodyArray.forEach((el) => {
   }
 
   const mainToggleBtn = document.createElement('button');
-  mainToggleBtn.textContent = '📖';
+  mainToggleBtn.innerHTML = `<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAKuElEQVR42u2aeXRU1R3H3733LfNmyWSZCVlkC1v2BIOQEAMJQRDQgFAVoXiQHKDi0p6eU4+2bpRjT61VW7Rqq21VkCpqBQHZAhhCICEkRAiSlZCQhCST2fPmzZt33739Y8QDtHrIJCD25P75trmfd7+/3/3+fm/A2AlJzI95QOZHPoYBhgGGAYYB/q8AIAQAgMuPAAAghFcdvBkBKGUQgqqKNU27fLqEEFVVCaHXiWHIADiOtdudOdnZSUmJXq8XQgghxKpqtVoK8meMGhUvyzKEQ69YFBFlHYKnICRJvvS0lA3rnzMZjVXVNYQQjuPcHk9udvaG55+NjIisrjmJsTrk6zAErwQAQAiJioxYtXJlRnoahJDnOUopwzCUUkEniKK4aFHRgvl3ulxujmODp24WAEopx3Eej/fee5fMnJGLMcZYI4R+exoh1NHRKfX3L1+2NHf6dIfDxXHcTQTA87zD4Zg5M2918cqq6ppTp88YTUZKyeXrAyBobWu3Rkc/tHJFfHxcQB1KIcHBJU0o+/0JCWMfW7dWVdQT1TUa0eCVk9M0LcwUVlv71f59B4ruWrB40cJAQGFZ9qYAQAghhNYUr5o8OfPTbdvb2ttNRqNGyJUiYyCEARUfKi2tb2hcvnxpTna2w+EYKiHBkKUvCEJPT2/hrPyFRXcfLis/UV2DIPqfFxNC9Dqhp7f385279DpxTfFDY8eMGaqsGuIjWJb1eryTMzPWrV3T2dlVUnIQY8xdSj7fBXz6dN2Onbtysqc+uGIZyyKE0A8DEMyb5gjzL3/xWFxMzPadO3t6ewVBIFeJ5wodMcGtreJ4Vd2Zs/f9ZEn2tGk2Wx8/aCHB0KQv+/33LVkydeqUnbt3f/31WY7jKKUAgO9KL4BhKCGCIEiS74vde32yvLq4eMKEcb5BC2nANyMIfT7f1Kxbly+7v7GxufL4iSASAAxWMcaYaNqlpaAMwxBKMMbBFSCE8Dzf1NKybduOjPSUtauLyfdiDz0AAICBgBCyZPEiUS8e+rLU6/XyPE8pxZjEx8fFxIxwud0+n4wQopQilnW7PSrGoigqihKcKoKw+uTJqurq3Nyc1JRkRfHfUACs4lGjR2ZlZdXVnW093waDE0XI4/UkjBkDAWhoaFQUBUJICMNz3MWL3U6Hc9KkCRaLBWMc3PtkWa6pqTXojTnTpnk8/YOJ5gED+P1KRlq6Xi+erquTJInnOACAoiixsTFTsrKamlrO1jfwPM8wDKVEFMXmlpbDR8rGjU3ISE+TZTk4Vwih0+XWNJyRkc4LfDB+bhCApuGYmBEAAI/HE9R6UNyzCwri4mI+3bat9XybyWQihBBCEEIAgC9Lyzo6OgpnFURbrbLsZwDD85ytz9bU1BwdbQ03mzVNu3FBDCGU+iVR1JmMxmD8SZI0evTovLzc8orK3Xv29fT0eDyeoMnz+/0BVa2tPbX103/HxcXm588AEEAGEkJFnS4qKopoWJIkCGHIFnVgAIQQQRDOnPlakQMTJ4w3GAyapukN+tmFBZIkvfP3d2022yPr1t455w4AgNPpihkx4qcPLE0Yl7D5gw+rqk7MKSwcM3qUJEkY4/j4+NGjRlbX1A4ykw6soAm+147OruTkxLS01KbmlvPn27KnTr13yeKXX/nT4bIjL2x4PnHSxMmZGaqKz7W2rlldvGD+vJSkJEnq/2LPvtTk5OSkxJO1XyEICwpmhpnNb/717T5bH8uGXiQMuCKDEPr9iuyX582dCyFwuVyLFxaZzeajFZUL5s9LSkz6/UsvcyxbWJA/f95cnSi+9bd3BEFY/sD9qSkper04duwYt8erado9i4oOlR7+10dbRZ34PVv4dSkpRVHX2taWlpp6W1ZWekaaTuD/8MdXY2NjBF548aWX6xsa6+sbRo68JSMt7d33Nn32+Y6W5nMsy06enFly8KDL5cqdnm0yhVktlmfWb7D32XmeHwwACKG9DiHEGBuNptc3vpI/I++Z53772htvpqWmOuz2iz090Var0+UaeUt8WFjYhQsdDMMoikIpNZvN3T09OdlTX1i/XhR1b//jn+9u+iDCbFZV9QdwoxBCTVONBsOXpWU7du4yGgxtbW0+WbZaLIqihJlMvb22+voGrGmapvE8LwiCJElhJlNt7aktH36oE0WsYg1jwAy2NAsFgGVZWZaf/vVTo0aOeu/9zQ6HQy+KOp0u2AJiWRZjzPOcwaAHl5ycqqoAAJ0gaJq2a/eeujNnfv74o5npaW63e5DV2YABOJa12WyFswryZ+Rt/fiTI+XlAELZ7/d4PBZLFKXU6/WyLCKEahoJGm+312s2h/E819nVZTKZ7HbH+5u2IAgfXruGF/hBLsLAghgAQCgNM5nWP/c01rRXN27s7unlOG5EdHTR3XctW3p/wtgx7e0XXC73JTdBWZadmXd78UMrp+dk+/3+Cx2dHMd1dHXxLHf3gvkdF7uOVVSGh4djTQM3AIDjOJfb/ei6n80qyH/9jbcqKo6LouhwOFasWPbkE79KmjTp9tund3Z2VdfU8DwPIfT55KSkxN88+cQdhYWZmenxcXGlh8sCgYBPli9e7M7NzU1LST5w8FBAURCE9HpLCCEkSVLipIn3LCw6eqxif8mBQEBFCGGMo6KiKKVd3d0IoYjIiODGBACDMQ43m3mB77XZXC43YlFMtDUY5d09Pe9v/mDi+PGPP/JwQFVDNqRwQPphEXp47RqE2C0fbfV4vXq9DmNsMBiOHas8dfp0VGRk+4WOmpqTsuwPOjxR1LWcO1d1olovigyllcerms+1CoJAKdE07cDBQ3v3l9y1YH5mRrrL7WZZdB0lhBDyer1z5sxetfLBTZu3fLFnD6U0OEuO43p7befb2vrs9s+2bz9WUYkQBABQ+s2idXR2OZzOsvKjH3/ymdPl4jlO0wjPc/39/Xanc0ZeXnxsbOmRstCi+VoBgpvXU08+4fV6//zaXxwOp06n+9bAaJp2rrV1776SpubmoIW+/MbeXlvJwUPHq05QSgRB+Lb/jhDq6+vjeW7+vLmtbW319Q2CIAzUFMFrnL2iKLdNyUpJTt72+c4+u10UrzAwAACDwRAbGxMeHn5VaRJsqMSMGBFttSKECCHBC4J1nCRJe/eXtLW3z8zLUwKhtBzhNapfCQQy0tMIIafr6vol6aqYo5RqmqaqKsb4v19hcINTVfWqU5RSnSBIkq+7u+fWzEyjwRBCacZeewQrisIiZA4L41j2mwJ/sN+jIGUYnyR5vV6/309IKHXZNQFQSgWOq29sEgRhzpzZVSeqHQ6HKIqD/KxANM2vKClJSZmZmc0tLU6n02gwDLS8vFYAxLKdnZ1l5eWLFxY1NjQerajEGGtYC80HAAYQSiEEE8ePX128yhIV8erGXREREdrAffW12mkIYSAQiIqMfP7Zp6dk3dp5scveZyeEhqojoGmaThTGJ4xzuly/e/GlkgMHo63WYN/letUDCCElELBaLWkpqdNzpiVOmshzIdYilFKO5+x2R9mRo0eOlJ9tqLdYLH5/KB2ugRU0wZ1LURSfLAcCAUppyF6SMhRBpNeLol7kOV4N9bPNwLx4MIvr9XqjwQAgYAbnhCmllFJCCMY45JzGhvCr2mAaUUM9hv8rMQwwDDAMMAwwDDAMMAwwDPAjHv8BPiVmk628N1QAAAAASUVORK5CYII=" alt="WTR" style="width:22px;height:22px;display:block;border-radius:4px;">`;
   Object.assign(mainToggleBtn.style, {
     position: 'fixed', top: '10px', right: '10px', zIndex: '100001',
     padding: '6px 12px', fontSize: '14px', backgroundColor: '#222', color: '#fff',
@@ -1967,6 +2045,7 @@ if (i > 0) {
     if (NOVEL_NETWORK_REGEX.test(clean) || DOMAIN_NAME_REGEX.test(clean)) return true;
     return getCustomBlacklist().some(entry => clean.includes(normalizeBlacklistText(entry)));
   }
+  window.wtrIsBlockedLine = containsBlockedContent; // lets the EPUB downloader strip watermark lines too
 
 function removeBlockedParagraphs() {
     document.querySelectorAll('.wtr-line.pr-line-text, .wtr-line.pr-line-array').forEach(el => {
