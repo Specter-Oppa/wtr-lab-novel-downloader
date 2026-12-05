@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         WTR LAB Mobile and PC Updated V7 Chapter Download + Word Replace
 // @namespace    Violentmonkey Scripts
-// @version      7.9.4
+// @version      7.9.5
 // @icon         data:image/png;base64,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
 // @description  Advanced text replacer that preserves the site glossary, PC and mobile friendly and full JSON import/export compatibility. Works for beta site, but does not download from beta site. Can blacklist terms and remove watermarks. Comment feedback if not good. 
 // @author       lieflatandsleep (saltedfish)
@@ -469,6 +469,173 @@ ${spineItems.join("\n")}
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   }
 
+function chooseExportFormat() {
+  return new Promise(resolve => {
+    const tc = getThemeColors();
+    const overlay = document.createElement('div');
+    Object.assign(overlay.style, {
+      position: 'fixed', inset: '0', zIndex: '2147483647',
+      display: 'flex', alignItems: 'center', justifyContent: 'center',
+      padding: '16px', background: 'rgba(0,0,0,0.72)', fontFamily: 'sans-serif'
+    });
+
+    const dialog = document.createElement('div');
+    Object.assign(dialog.style, {
+      width: '100%', maxWidth: '360px', padding: '20px',
+      color: tc.fg, background: tc.bg, border: `2px solid ${tc.border}`,
+      borderRadius: '10px', boxShadow: '0 8px 32px rgba(0,0,0,0.7)'
+    });
+    dialog.setAttribute('role', 'dialog');
+    dialog.setAttribute('aria-modal', 'true');
+    dialog.setAttribute('aria-labelledby', 'wtr-export-title');
+
+    const heading = document.createElement('h2');
+    heading.id = 'wtr-export-title';
+    heading.textContent = 'Choose download format';
+    Object.assign(heading.style, { margin: '0 0 8px', fontSize: '18px' });
+
+    const description = document.createElement('p');
+    description.textContent = 'PDF opens the print dialog. Choose Save as PDF to create the file.';
+    Object.assign(description.style, { margin: '0 0 16px', lineHeight: '1.45' });
+
+    const buttons = document.createElement('div');
+    Object.assign(buttons.style, { display: 'flex', gap: '8px' });
+    const buttonStyle = {
+      flex: '1', padding: '10px 8px', border: '0',
+      borderRadius: '5px', cursor: 'pointer', fontWeight: 'bold'
+    };
+    const epubButton = document.createElement('button');
+    epubButton.type = 'button';
+    epubButton.textContent = 'EPUB';
+    Object.assign(epubButton.style, buttonStyle, { background: tc.border, color: '#000' });
+
+    const pdfButton = document.createElement('button');
+    pdfButton.type = 'button';
+    pdfButton.textContent = 'PDF';
+    Object.assign(pdfButton.style, buttonStyle, { background: '#dc3545', color: '#fff' });
+
+    const cancelButton = document.createElement('button');
+    cancelButton.type = 'button';
+    cancelButton.textContent = 'Cancel';
+    Object.assign(cancelButton.style, {
+      display: 'block', margin: '12px auto 0', padding: '6px 12px',
+      color: tc.fg, background: 'transparent', border: `1px solid ${tc.fg}`,
+      borderRadius: '4px', cursor: 'pointer'
+    });
+
+    const previousFocus = document.activeElement;
+    let settled = false;
+    const finish = result => {
+      if (settled) return;
+      settled = true;
+      document.removeEventListener('keydown', onKeyDown);
+      overlay.remove();
+      if (previousFocus && previousFocus.isConnected) previousFocus.focus();
+      resolve(result);
+    };
+    const onKeyDown = event => {
+      if (event.key === 'Escape') finish(null);
+    };
+
+    epubButton.onclick = () => finish({ format: 'epub' });
+    pdfButton.onclick = () => {
+      const printWindow = window.open('', '_blank');
+      if (!printWindow) {
+        alert('Allow pop-ups for WTR-LAB to create a PDF.');
+        return;
+      }
+      finish({ format: 'pdf', printWindow });
+    };
+    cancelButton.onclick = () => finish(null);
+    overlay.onclick = event => {
+      if (event.target === overlay) finish(null);
+    };
+    buttons.append(epubButton, pdfButton);
+    dialog.append(heading, description, buttons, cancelButton);
+    overlay.appendChild(dialog);
+    document.addEventListener('keydown', onKeyDown);
+    document.body.appendChild(overlay);
+    epubButton.focus();
+  });
+}
+
+async function downloadAsPDF(novelTitle, allContent, chapterOrders, printWindow) {
+  if (!printWindow || printWindow.closed) {
+    throw new Error('The PDF print window was closed before export.');
+  }
+
+  const bookTitle = cleanBookText(novelTitle) || 'Untitled';
+  const chapterSections = allContent.map(html => `<section class="chapter">${html}</section>`).join('\n');
+  const printHtml = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${escapeXml(bookTitle)}</title>
+<style>
+@page { margin: 22mm 20mm; }
+body { margin: 0; color: #111; font-family: Georgia, "Times New Roman", serif; font-size: 11pt; line-height: 1.7; }
+.titlepage { min-height: 80vh; display: flex; flex-direction: column; justify-content: center; text-align: center; page-break-after: always; break-after: page; }
+.titlepage h1 { font-size: 24pt; line-height: 1.3; }
+.titlepage p { font-style: italic; }
+.chapter { page-break-before: always; break-before: page; }
+.chapter:first-of-type { page-break-before: auto; break-before: auto; }
+.chapter h1 { margin: 0 0 1.8em; text-align: center; font-size: 16pt; line-height: 1.3; page-break-after: avoid; break-after: avoid; }
+.chapter p { margin: 0; text-align: justify; text-indent: 1.25em; orphans: 2; widows: 2; }
+.chapter p:first-of-type { text-indent: 0; }
+@media screen {
+  body { max-width: 760px; margin: 32px auto; padding: 0 24px; }
+  .titlepage { min-height: 75vh; }
+}
+</style>
+</head>
+<body>
+<header class="titlepage"><h1>${escapeXml(bookTitle)}</h1><p>${chapterOrders.length} chapters</p></header>
+${chapterSections}
+</body>
+</html>`;
+
+  return new Promise((resolve, reject) => {
+    let poll;
+    const finish = () => {
+      if (poll) clearInterval(poll);
+      resolve();
+    };
+    printWindow.onafterprint = () => printWindow.close();
+    let printStarted = false;
+    const startPrint = () => {
+      if (printStarted) return;
+      printStarted = true;
+      setTimeout(() => {
+        if (printWindow.closed) return;
+        try {
+          printWindow.focus();
+          printWindow.print();
+        } catch (error) {
+          if (poll) clearInterval(poll);
+          printWindow.close();
+          reject(error);
+        }
+      }, 250);
+    };
+    printWindow.onload = startPrint;
+    poll = setInterval(() => {
+      if (printWindow.closed) finish();
+    }, 250);
+
+    try {
+      printWindow.document.open();
+      printWindow.document.write(printHtml);
+      printWindow.document.close();
+      setTimeout(startPrint, 1000);
+    } catch (error) {
+      if (poll) clearInterval(poll);
+      printWindow.close();
+      reject(error);
+    }
+  });
+}
+
   // --- 7. FETCH ENGINE ---
 // --- Chapter HTML helpers ---
 function escapeText(str) { return (str + "").replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]); }
@@ -672,17 +839,33 @@ bodyArray.forEach((el) => {
     }
 
     if (successfulChapters.length > 0) {
-      updateStatusBar("Packaging EPUB...", "#17a2b8");
-
       const minO = Math.min(...successfulOrders);
       const maxO = Math.max(...successfulOrders);
       const rangeTag = minO === maxO ? `[Ch ${minO}]` : `[Ch ${minO}-${maxO}]`;
       const fullTitle = `${title} ${rangeTag}`;
 
-      await downloadAsEPUB(fullTitle, successfulChapters, successfulOrders);
+      const output = await chooseExportFormat();
+      if (!output) {
+        updateStatusBar("Export canceled. Chapters remain in temporary storage; export them later from Library.", "#ffcc00");
+        return;
+      }
+
+      try {
+        if (output.format === 'pdf') {
+          updateStatusBar("Preparing PDF. Choose Save as PDF in Chrome's print dialog...", "#17a2b8");
+          await downloadAsPDF(fullTitle, successfulChapters, successfulOrders, output.printWindow);
+        } else {
+          updateStatusBar("Packaging EPUB...", "#17a2b8");
+          await downloadAsEPUB(fullTitle, successfulChapters, successfulOrders);
+        }
+      } catch (error) {
+        console.error("[EXPORT] Book export failed:", error);
+        updateStatusBar(`Export failed: ${error instanceof Error ? error.message : String(error)}`, "#dc3545");
+        return;
+      }
       addToLibrary(novelId, fullTitle, coverUrl, totalChapters, maxO, successfulOrders);
       await clearTempProgress(); // <-- await
-      updateStatusBar("✅ Download Complete!", "#28a745");
+      updateStatusBar(`✅ ${output.format.toUpperCase()} export complete!`, "#28a745");
       if (activeTab === 'library') renderBody();
     }
   }
@@ -789,7 +972,8 @@ bodyArray.forEach((el) => {
         <h3 style="margin-top:0; color:${tc.border};">How to Use</h3>
         <p><b>1. Start from a Chapter:</b> Downloads must be initiated from inside a chapter page, not the novel index, to bypass security.</p>
         <p><b>2. Auto-Resume:</b> If Cloudflare blocks the script, it will reload the page and wait for your configured Resume Delay (default 9 seconds, see Settings) after clearance before automatically continuing.</p>
-        <p><b>3. V7 Replacements:</b> Your active word replacer rules (including lookarounds and ¢ logic) are automatically applied to the EPUB text before it is packaged.</p>
+        <p><b>3. Export format:</b> Choose EPUB or PDF after chapters download. PDF opens Chrome's print dialog; select Save as PDF.</p>
+        <p><b>4. V7 Replacements:</b> Your active word replacer rules (including lookarounds and ¢ logic) are applied before export.</p>
       `;
     }
     else if (activeTab === 'settings') {
@@ -880,15 +1064,28 @@ if (activeTab !== 'library') return; // Abort if user navigated away while waiti
       tempBar.innerHTML = `<b>Temp Storage:</b> ${temp ? `Chap ${lastCh} saved (${temp.orders?.length||0} total) — "${escapeXml(temp.title)}"` : 'None'}<br>`;
 
       const btnRow = document.createElement('div'); btnRow.style.marginTop = '6px';
-      const dlSaved = document.createElement('button'); dlSaved.textContent = 'Download Saved';
+      const dlSaved = document.createElement('button'); dlSaved.textContent = 'Export Saved';
       dlSaved.onclick = async () => {
         const savedTemp = await loadTempProgress();
         if(!savedTemp) return alert('No saved progress.');
-        updateStatusBar("Packaging Saved EPUB...", "#17a2b8");
-        await downloadAsEPUB(savedTemp.title, savedTemp.chapters, savedTemp.orders);
+        const output = await chooseExportFormat();
+        if (!output) return;
+        try {
+          if (output.format === 'pdf') {
+            updateStatusBar("Preparing saved PDF. Choose Save as PDF in Chrome's print dialog...", "#17a2b8");
+            await downloadAsPDF(savedTemp.title, savedTemp.chapters, savedTemp.orders, output.printWindow);
+          } else {
+            updateStatusBar("Packaging Saved EPUB...", "#17a2b8");
+            await downloadAsEPUB(savedTemp.title, savedTemp.chapters, savedTemp.orders);
+          }
+        } catch (error) {
+          console.error("[EXPORT] Saved book export failed:", error);
+          updateStatusBar(`Saved export failed: ${error instanceof Error ? error.message : String(error)}`, "#dc3545");
+          return;
+        }
         await clearTempProgress();
         renderBody();
-        updateStatusBar("Saved EPUB Downloaded!", "#28a745");
+        updateStatusBar(`Saved ${output.format.toUpperCase()} export complete!`, "#28a745");
       };
       const clrSaved = document.createElement('button'); clrSaved.textContent = 'Clear Temp';
       clrSaved.onclick = async () => { await clearTempProgress(); renderBody(); };

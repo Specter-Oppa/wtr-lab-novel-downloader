@@ -1,6 +1,8 @@
 # WTR-LAB Novel Downloader
 
-A Chrome extension based on WTR LAB userscript 7.9.3, packaged as extension version 7.9.4. EPUB chapters are formatted with book-style paragraphs and retain only letters, numbers, commas, and periods in visible text.
+A Chrome extension based on WTR LAB userscript 7.9.3, packaged as extension version 7.9.5. EPUB and PDF exports use book-style formatting and retain only letters, numbers, commas, and periods in chapter text.
+
+After chapters download, choose EPUB or PDF. The PDF option opens Chrome's print dialog; select **Save as PDF** to download the PDF.
 
 ## Install in Chrome
 

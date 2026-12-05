@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "WTR LAB Downloader V7",
-  "description": "WTR LAB chapter downloader, EPUB export, glossary-aware replacements, and watermark controls.",
-  "version": "7.9.4",
+  "description": "WTR LAB chapter downloader, EPUB and PDF export, glossary-aware replacements, and watermark controls.",
+  "version": "7.9.5",
   "icons": {
     "128": "icon.png"
   },
