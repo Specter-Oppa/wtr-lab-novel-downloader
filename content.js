@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         WTR LAB Mobile and PC Updated V7 Chapter Download + Word Replace
 // @namespace    Violentmonkey Scripts
-// @version      7.9.3
+// @version      7.9.4
 // @icon         data:image/png;base64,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
 // @description  Advanced text replacer that preserves the site glossary, PC and mobile friendly and full JSON import/export compatibility. Works for beta site, but does not download from beta site. Can blacklist terms and remove watermarks. Comment feedback if not good. 
 // @author       lieflatandsleep (saltedfish)
@@ -344,10 +344,10 @@ function findCoverImageUrl() {
   }
 
 const EPUB_CSS = `
-body { margin: 0; padding: 0 4%; font-family: Georgia, "Times New Roman", serif; line-height: 1.65; text-align: left; }
-h1 { font-size: 1.45em; font-weight: bold; text-align: center; line-height: 1.3; margin: 1.6em 0 1.5em; }
-p { margin: 0 0 0.95em; padding: 0; orphans: 2; widows: 2; }
-p.scene { text-align: center; margin: 1.4em 0; }
+body { margin: 0; padding: 0 6%; font-family: Georgia, "Times New Roman", serif; line-height: 1.7; text-align: justify; hyphens: auto; }
+h1 { font-size: 1.45em; font-weight: bold; text-align: center; line-height: 1.3; margin: 1.6em 0 1.5em; break-after: avoid; page-break-after: avoid; }
+p { margin: 0; padding: 0; text-indent: 1.25em; orphans: 2; widows: 2; }
+p:first-of-type { text-indent: 0; }
 .titlepage { text-align: center; margin-top: 30%; }
 .titlepage h1 { font-size: 1.8em; margin-bottom: 0.6em; }
 .titlepage p { font-style: italic; opacity: 0.8; }
@@ -373,7 +373,7 @@ async function downloadAsEPUB(novelTitle, allContent, chapterOrders) {
     const metaInf = zip.folder("META-INF");
     const oebps = zip.folder("OEBPS");
     const bookUuid = `urn:uuid:${crypto.randomUUID()}`;
-    const bookTitle = novelTitle || "Untitled";
+    const bookTitle = cleanBookText(novelTitle) || "Untitled";
 
     metaInf.file("container.xml", `<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`);
     oebps.file("style.css", EPUB_CSS);
@@ -474,6 +474,16 @@ ${spineItems.join("\n")}
 function escapeText(str) { return (str + "").replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]); }
 function unescapeXml(str) { return (str + "").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&'); }
 
+function cleanBookText(text) {
+  return String(text || "")
+    .replace(/([\p{L}\p{N}])['’]([\p{L}\p{N}])/gu, "$1$2")
+    .replace(/[^\p{L}\p{N}\s,.]/gu, " ")
+    .replace(/\s+([,.])/g, "$1")
+    .replace(/([,.]){2,}/g, "$1")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function formatChapterTitle(order, title) {
   const t = String(title || "").replace(/\s+/g, " ").trim();
   if (!t) return `Chapter ${order}`;
@@ -486,14 +496,10 @@ function buildChapterHtml(order, title, text) {
   const isBlocked = (typeof window.wtrIsBlockedLine === "function") ? window.wtrIsBlockedLine : () => false;
   const lines = String(text || "")
     .split(/\r?\n/)
-    .map(l => l.replace(/\s+/g, " ").trim())
-    .filter(l => l && !isBlocked(l));
-  const body = lines.map(l =>
-    /^[\*\-–—=~#•·_\s]{3,}$/.test(l)
-      ? `<p class="scene">* * *</p>`
-      : `<p>${escapeText(l)}</p>`
-  ).join("\n");
-  return `<h1>${escapeText(formatChapterTitle(order, title))}</h1>\n${body}`;
+    .map(cleanBookText)
+    .filter(l => /[\p{L}\p{N}]/u.test(l) && !isBlocked(l));
+  const body = lines.map(l => `<p>${escapeText(l)}</p>`).join("\n");
+  return `<h1>${escapeText(cleanBookText(formatChapterTitle(order, title)))}</h1>\n${body}`;
 }
 
 // --- 7. FETCH ENGINE ---
